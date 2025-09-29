@@ -1,6 +1,6 @@
 # THe las lecture of JS 
 
-![image](.)
+![image](./add%20the%20text%20_Hand%20M.png)
 
 
 ## table of contents 
